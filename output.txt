@@ -1,0 +1,4 @@
+Bonjour
+Voici un test
+Lecture de fichier Java
+Nombre total de lignes copiées : 3
